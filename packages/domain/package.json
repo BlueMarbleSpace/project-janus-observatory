@@ -1,0 +1,26 @@
+{
+  "name": "@janus/domain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./asset": "./src/asset.ts",
+    "./evidence": "./src/evidence.ts",
+    "./observatory-engine": "./src/observatory-engine.ts",
+    "./published-table": "./src/published-table.ts",
+    "./runtime-release": "./src/runtime-release.ts",
+    "./scenario": "./src/scenario.ts",
+    "./scientific-dataset": "./src/scientific-dataset.ts",
+    "./source-manifest": "./src/source-manifest.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

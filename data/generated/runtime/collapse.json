@@ -1,0 +1,2741 @@
+{
+  "schemaVersion": "1.1.0",
+  "id": "janus.collapse.model-and-reported-results.arxiv-v1",
+  "title": "Collapse-recovery model parameters and reported outcomes",
+  "contentOrigin": "transcribed",
+  "evidenceKind": "reported",
+  "source": {
+    "sourceId": "JANUS-PAPER-05",
+    "sourceVersion": "arXiv:2604.13774v1",
+    "locator": {
+      "page": 7,
+      "section": "Sections 3.2-4.1",
+      "table": "Table 4"
+    }
+  },
+  "sourceLicense": "CC BY 4.0",
+  "transcriptionMethod": "Parameters were transcribed from Table 4. Results include only values stated in prose or exactly defined by the paper; unreported chart-only values remain null pending digitization or author raw runs. Rendered pages 7 and 9-11 were visually checked.",
+  "assumptions": [
+    "The paper describes 200 independent Monte Carlo simulations per scenario over 1,000 yearly time steps.",
+    "The result values are reported ensemble summaries, not independently reproduced simulation outputs.",
+    "A null result means no exact or safely rounded prose value was transcribed; it is not numeric zero."
+  ],
+  "notes": [
+    "The paper's Code Availability statement on rendered page 20 links the author-hosted public repository https://github.com/celiablanco/technocycles. At audited commit 910770dbe9224a9f7b1e003fdc7c000c2d78a5c2, notebooks/figures.ipynb contains the simulation and figure code and initializes the main Monte Carlo generator with seed 12345; sensitivity batches use seed 54321.",
+    "The same commit contains notebooks/technosphere_summary.csv with aggregate results but no committed per-run trajectories. The repository declares no software or data license, so neither code nor CSV is ingested into canonical runtime data pending rights clarification.",
+    "This dataset therefore remains a transcription of the CC BY 4.0 paper; its result values have not been replaced by the unlicensed aggregate CSV.",
+    "Figure-only values are intentionally not guessed from bar heights.",
+    "Every simulation setting, parameter definition, scenario parameter, and reported-result field carries an exact source locator. Null figure-only outcomes carry resultCaptureStatus not_transcribed."
+  ],
+  "simulation": {
+    "windowYears": 1000,
+    "timeStepYears": 1,
+    "monteCarloRunsPerScenario": 200
+  },
+  "parameterDefinitions": [
+    {
+      "id": "r",
+      "label": "Technological growth rate",
+      "unit": "per year",
+      "definition": "Fixed linear annual increase in technological capacity.",
+      "fieldProvenance": {
+        "id": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "r",
+              "column": "Symbol"
+            }
+          }
+        ],
+        "label": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "r",
+              "column": "Definition"
+            }
+          }
+        ],
+        "unit": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "r",
+              "column": "Unit"
+            }
+          }
+        ],
+        "definition": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "r",
+              "column": "Definition"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "R0",
+      "label": "Initial resource stock",
+      "unit": "model resource units",
+      "definition": "Resource stock available at the beginning of a run.",
+      "fieldProvenance": {
+        "id": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "R0",
+              "column": "Symbol"
+            }
+          }
+        ],
+        "label": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "R0",
+              "column": "Definition"
+            }
+          }
+        ],
+        "unit": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "R0",
+              "column": "Unit"
+            }
+          }
+        ],
+        "definition": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "R0",
+              "column": "Definition"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "delta",
+      "label": "Resource depletion rate",
+      "unit": "model resource units per year",
+      "definition": "Constant annual decrease in available resource stock.",
+      "fieldProvenance": {
+        "id": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "delta",
+              "column": "Symbol"
+            }
+          }
+        ],
+        "label": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "delta",
+              "column": "Definition"
+            }
+          }
+        ],
+        "unit": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "delta",
+              "column": "Unit"
+            }
+          }
+        ],
+        "definition": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "delta",
+              "column": "Definition"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "cf",
+      "label": "Collapse survival fraction",
+      "unit": "fraction",
+      "definition": "Fraction of technological capacity retained through a collapse event.",
+      "fieldProvenance": {
+        "id": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "cf",
+              "column": "Symbol"
+            }
+          }
+        ],
+        "label": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "cf",
+              "column": "Definition"
+            }
+          }
+        ],
+        "unit": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "cf",
+              "column": "Unit"
+            }
+          }
+        ],
+        "definition": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "cf",
+              "column": "Definition"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rd",
+      "label": "Recovery delay",
+      "unit": "years",
+      "definition": "Dormant period before growth and resource use resume after collapse.",
+      "fieldProvenance": {
+        "id": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "rd",
+              "column": "Symbol"
+            }
+          }
+        ],
+        "label": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "rd",
+              "column": "Definition"
+            }
+          }
+        ],
+        "unit": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "rd",
+              "column": "Unit"
+            }
+          }
+        ],
+        "definition": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "rd",
+              "column": "Definition"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "rf",
+      "label": "Recovery fraction",
+      "unit": "fraction of R0",
+      "definition": "Fraction of original resource stock restored after the recovery delay.",
+      "fieldProvenance": {
+        "id": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "rf",
+              "column": "Symbol"
+            }
+          }
+        ],
+        "label": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "rf",
+              "column": "Definition"
+            }
+          }
+        ],
+        "unit": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "rf",
+              "column": "Unit"
+            }
+          }
+        ],
+        "definition": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "rf",
+              "column": "Definition"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "h",
+      "label": "Existential hazard rate",
+      "unit": "per year",
+      "definition": "Fixed annual probability of an exogenous collapse-triggering event.",
+      "fieldProvenance": {
+        "id": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "h",
+              "column": "Symbol"
+            }
+          }
+        ],
+        "label": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "h",
+              "column": "Definition"
+            }
+          }
+        ],
+        "unit": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "h",
+              "column": "Unit"
+            }
+          }
+        ],
+        "definition": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 3,
+              "section": "3.1 Simulation framework",
+              "row": "h",
+              "column": "Definition"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "scenarioId": "S1",
+      "parameters": {
+        "r": 0.002,
+        "R0": 400,
+        "delta": 1.2,
+        "cf": 0.6,
+        "rd": 40,
+        "rf": 0.15,
+        "h": 0.003
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 0,
+        "meanDutyCycle": null,
+        "meanTimeToFirstCollapseYears": null,
+        "meanCollapseCount": 10,
+        "precision": "approximate_text",
+        "summary": "Collapses in every run; first collapse occurs within 200 years on average and the scenario undergoes nearly 10 collapses."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S1",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S1",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S1",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S1",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S1",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S1",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S1",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S1",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S1",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S1",
+                "column": "Mean duty cycle (Dc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S1",
+                "column": "Mean time to first collapse (Tc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S1",
+                "column": "Mean collapse count (Nc)"
+              }
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S1",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S1",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "not_transcribed",
+        "meanTimeToFirstCollapseYears": "not_transcribed",
+        "meanCollapseCount": "captured",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    },
+    {
+      "scenarioId": "S2",
+      "parameters": {
+        "r": 0.0026,
+        "R0": 700,
+        "delta": 1.5,
+        "cf": 0.3,
+        "rd": 70,
+        "rf": 0.1,
+        "h": 0.001
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 0,
+        "meanDutyCycle": null,
+        "meanTimeToFirstCollapseYears": null,
+        "meanCollapseCount": null,
+        "precision": "figure_only",
+        "summary": "The source states that S2 collapses in every run; other outcome values are shown only in Figure 3."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S2",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S2",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S2",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S2",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S2",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S2",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S2",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S2",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 10,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S2",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S2",
+                "column": "Mean duty cycle (Dc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S2",
+                "column": "Mean time to first collapse (Tc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S2",
+                "column": "Mean collapse count (Nc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 10,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S2",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 10,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S2",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "not_transcribed",
+        "meanTimeToFirstCollapseYears": "not_transcribed",
+        "meanCollapseCount": "not_transcribed",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    },
+    {
+      "scenarioId": "S3",
+      "parameters": {
+        "r": 0.0001,
+        "R0": 2400,
+        "delta": 0,
+        "cf": 1,
+        "rd": 0,
+        "rf": 1,
+        "h": 0
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 1,
+        "meanDutyCycle": 1,
+        "meanTimeToFirstCollapseYears": 1000,
+        "meanCollapseCount": 0,
+        "precision": "exact_text",
+        "summary": "Uninterrupted activity and resource stability for the full simulation window."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S3",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S3",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S3",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S3",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S3",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S3",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S3",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S3",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S3",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S3",
+                "column": "Mean duty cycle (Dc)"
+              }
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S3",
+                "column": "Mean time to first collapse (Tc)"
+              }
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S3",
+                "column": "Mean collapse count (Nc)"
+              }
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S3",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S3",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "captured",
+        "meanTimeToFirstCollapseYears": "captured",
+        "meanCollapseCount": "captured",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    },
+    {
+      "scenarioId": "S4",
+      "parameters": {
+        "r": 0.006,
+        "R0": 600,
+        "delta": 2.5,
+        "cf": 0.2,
+        "rd": 100,
+        "rf": 0.1,
+        "h": 0
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 0,
+        "meanDutyCycle": 0.381,
+        "meanTimeToFirstCollapseYears": null,
+        "meanCollapseCount": 6.6,
+        "precision": "approximate_text",
+        "summary": "Collapses in every run and has the lowest reported mean duty cycle, with frequent deep collapses."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S4",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S4",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S4",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S4",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S4",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S4",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S4",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S4",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S4",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S4",
+                "column": "Mean duty cycle (Dc)"
+              }
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S4",
+                "column": "Mean time to first collapse (Tc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S4",
+                "column": "Mean collapse count (Nc)"
+              }
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S4",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S4",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "captured",
+        "meanTimeToFirstCollapseYears": "not_transcribed",
+        "meanCollapseCount": "captured",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    },
+    {
+      "scenarioId": "S5",
+      "parameters": {
+        "r": 0.0003,
+        "R0": 2500,
+        "delta": 0.1,
+        "cf": 0.9,
+        "rd": 20,
+        "rf": 0.8,
+        "h": 0.0005
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 0.66,
+        "meanDutyCycle": 0.99,
+        "meanTimeToFirstCollapseYears": null,
+        "meanCollapseCount": null,
+        "precision": "approximate_text",
+        "summary": "Avoids collapse in roughly two-thirds of runs and maintains near-continuous activity."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S5",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S5",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S5",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S5",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S5",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S5",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S5",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S5",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S5",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S5",
+                "column": "Mean duty cycle (Dc)"
+              }
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S5",
+                "column": "Mean time to first collapse (Tc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S5",
+                "column": "Mean collapse count (Nc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S5",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S5",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "captured",
+        "meanTimeToFirstCollapseYears": "not_transcribed",
+        "meanCollapseCount": "not_transcribed",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    },
+    {
+      "scenarioId": "S6",
+      "parameters": {
+        "r": 0.0018,
+        "R0": 1600,
+        "delta": 1,
+        "cf": 0.4,
+        "rd": 50,
+        "rf": 0.25,
+        "h": 0.005
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 0,
+        "meanDutyCycle": null,
+        "meanTimeToFirstCollapseYears": null,
+        "meanCollapseCount": 4.5,
+        "precision": "approximate_text",
+        "summary": "Collapses in every run; first collapse occurs within 200 years on average and about 4.5 collapses occur."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S6",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S6",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S6",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S6",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S6",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S6",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S6",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S6",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S6",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S6",
+                "column": "Mean duty cycle (Dc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S6",
+                "column": "Mean time to first collapse (Tc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S6",
+                "column": "Mean collapse count (Nc)"
+              }
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S6",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S6",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "not_transcribed",
+        "meanTimeToFirstCollapseYears": "not_transcribed",
+        "meanCollapseCount": "captured",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    },
+    {
+      "scenarioId": "S7",
+      "parameters": {
+        "r": 0.006,
+        "R0": 400,
+        "delta": 1.5,
+        "cf": 0.3,
+        "rd": 60,
+        "rf": 0.2,
+        "h": 0.001
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 0,
+        "meanDutyCycle": 0.57,
+        "meanTimeToFirstCollapseYears": 223,
+        "meanCollapseCount": 7.5,
+        "precision": "approximate_text",
+        "summary": "Consistent rebuilding after early collapse, with moderate continuity and repeated recovery cycles."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S7",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S7",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S7",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S7",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S7",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S7",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S7",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S7",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S7",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S7",
+                "column": "Mean duty cycle (Dc)"
+              }
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S7",
+                "column": "Mean time to first collapse (Tc)"
+              }
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S7",
+                "column": "Mean collapse count (Nc)"
+              }
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S7",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S7",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "captured",
+        "meanTimeToFirstCollapseYears": "captured",
+        "meanCollapseCount": "captured",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    },
+    {
+      "scenarioId": "S8",
+      "parameters": {
+        "r": 0.0015,
+        "R0": 800,
+        "delta": 1.3,
+        "cf": 0.6,
+        "rd": 70,
+        "rf": 0.35,
+        "h": 0
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 0,
+        "meanDutyCycle": 0.87,
+        "meanTimeToFirstCollapseYears": null,
+        "meanCollapseCount": 2,
+        "precision": "approximate_text",
+        "summary": "Low-frequency, self-stabilizing oscillations with about two collapses and a high duty cycle."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S8",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S8",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S8",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S8",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S8",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S8",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S8",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S8",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S8",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S8",
+                "column": "Mean duty cycle (Dc)"
+              }
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "reported",
+              "locator": {
+                "page": 11,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S8",
+                "column": "Mean time to first collapse (Tc)"
+              },
+              "note": "No exact prose value was transcribed; the value remains null rather than being guessed from Figure 3."
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S8",
+                "column": "Mean collapse count (Nc)"
+              }
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S8",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 9,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S8",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "captured",
+        "meanTimeToFirstCollapseYears": "not_transcribed",
+        "meanCollapseCount": "captured",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    },
+    {
+      "scenarioId": "S9",
+      "parameters": {
+        "r": 0.0011,
+        "R0": 900,
+        "delta": 1.3,
+        "cf": 0.5,
+        "rd": 70,
+        "rf": 0.35,
+        "h": 0
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 0,
+        "meanDutyCycle": 0.91,
+        "meanTimeToFirstCollapseYears": 689,
+        "meanCollapseCount": 1.5,
+        "precision": "approximate_text",
+        "summary": "Collapses later than the other collapse-prone scenarios, with multiple interruptions but high continuity."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S9",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S9",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S9",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S9",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S9",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S9",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S9",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S9",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S9",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S9",
+                "column": "Mean duty cycle (Dc)"
+              }
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S9",
+                "column": "Mean time to first collapse (Tc)"
+              }
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S9",
+                "column": "Mean collapse count (Nc)"
+              }
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S9",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S9",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "captured",
+        "meanTimeToFirstCollapseYears": "captured",
+        "meanCollapseCount": "captured",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    },
+    {
+      "scenarioId": "S10",
+      "parameters": {
+        "r": 0.0002,
+        "R0": 2700,
+        "delta": 0,
+        "cf": 1,
+        "rd": 0,
+        "rf": 1,
+        "h": 0
+      },
+      "reportedResults": {
+        "fractionNeverCollapsed": 1,
+        "meanDutyCycle": 1,
+        "meanTimeToFirstCollapseYears": 1000,
+        "meanCollapseCount": 0,
+        "precision": "exact_text",
+        "summary": "Uninterrupted activity and resource stability for the full simulation window."
+      },
+      "fieldProvenance": {
+        "scenarioId": [
+          {
+            "sourceId": "JANUS-PAPER-05",
+            "sourceVersion": "arXiv:2604.13774v1",
+            "evidenceKind": "transcribed",
+            "locator": {
+              "page": 7,
+              "table": "Table 4",
+              "row": "S10",
+              "column": "Scenario"
+            }
+          }
+        ],
+        "parameters": {
+          "r": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S10",
+                "column": "r"
+              }
+            }
+          ],
+          "R0": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S10",
+                "column": "R0"
+              }
+            }
+          ],
+          "delta": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S10",
+                "column": "delta"
+              }
+            }
+          ],
+          "cf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S10",
+                "column": "cf"
+              }
+            }
+          ],
+          "rd": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S10",
+                "column": "rd"
+              }
+            }
+          ],
+          "rf": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S10",
+                "column": "rf"
+              }
+            }
+          ],
+          "h": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 7,
+                "table": "Table 4",
+                "row": "S10",
+                "column": "h"
+              }
+            }
+          ]
+        },
+        "reportedResults": {
+          "fractionNeverCollapsed": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S10",
+                "column": "Fraction never collapsed (fnc)"
+              }
+            }
+          ],
+          "meanDutyCycle": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S10",
+                "column": "Mean duty cycle (Dc)"
+              }
+            }
+          ],
+          "meanTimeToFirstCollapseYears": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S10",
+                "column": "Mean time to first collapse (Tc)"
+              }
+            }
+          ],
+          "meanCollapseCount": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S10",
+                "column": "Mean collapse count (Nc)"
+              }
+            }
+          ],
+          "precision": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "editorial",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S10",
+                "column": "Precision classification"
+              },
+              "note": "Classification records whether the normalized result comes from exact prose, approximate prose, or figure-only evidence."
+            }
+          ],
+          "summary": [
+            {
+              "sourceId": "JANUS-PAPER-05",
+              "sourceVersion": "arXiv:2604.13774v1",
+              "evidenceKind": "transcribed",
+              "locator": {
+                "page": 8,
+                "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+                "figure": "Figure 3",
+                "row": "S10",
+                "column": "Reported outcome summary"
+              }
+            }
+          ]
+        }
+      },
+      "resultCaptureStatus": {
+        "fractionNeverCollapsed": "captured",
+        "meanDutyCycle": "captured",
+        "meanTimeToFirstCollapseYears": "captured",
+        "meanCollapseCount": "captured",
+        "precision": "captured",
+        "summary": "captured"
+      }
+    }
+  ],
+  "simulationProvenance": {
+    "windowYears": [
+      {
+        "sourceId": "JANUS-PAPER-05",
+        "sourceVersion": "arXiv:2604.13774v1",
+        "evidenceKind": "transcribed",
+        "locator": {
+          "page": 3,
+          "section": "3.1 Simulation framework",
+          "row": "Simulation window",
+          "column": "Duration"
+        }
+      }
+    ],
+    "timeStepYears": [
+      {
+        "sourceId": "JANUS-PAPER-05",
+        "sourceVersion": "arXiv:2604.13774v1",
+        "evidenceKind": "transcribed",
+        "locator": {
+          "page": 3,
+          "section": "3.1 Simulation framework",
+          "row": "Simulation window",
+          "column": "Time step"
+        }
+      }
+    ],
+    "monteCarloRunsPerScenario": [
+      {
+        "sourceId": "JANUS-PAPER-05",
+        "sourceVersion": "arXiv:2604.13774v1",
+        "evidenceKind": "transcribed",
+        "locator": {
+          "page": 8,
+          "section": "4.1 Monte Carlo Outcomes and Temporal Profiles",
+          "row": "Monte Carlo ensemble",
+          "column": "Runs per scenario"
+        }
+      }
+    ]
+  }
+}

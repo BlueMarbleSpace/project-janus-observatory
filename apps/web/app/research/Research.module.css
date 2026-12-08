@@ -1,0 +1,451 @@
+.studies h2,
+.appendixBand h2,
+.companionIntro h2,
+.sectionLead h2,
+.paperPanel h2,
+.darkPanel h2 {
+  font-size: clamp(2rem, 3.6vw, 3.6rem);
+  font-weight: 350;
+  letter-spacing: -0.02em;
+  line-height: 0.88;
+  margin: 0 0 24px;
+}
+
+.studies ol {
+  border-bottom: 1px solid var(--line);
+  counter-reset: study;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.studies li {
+  border-top: 1px solid var(--line);
+  counter-increment: study;
+}
+
+.studies a {
+  display: grid;
+  gap: 6px 32px;
+  grid-template-columns: 40px minmax(0, 1fr) minmax(0, 1.1fr);
+  padding: 24px 0;
+  text-decoration: none;
+  transition: background-color 160ms ease;
+}
+
+.studies a::before {
+  color: var(--acid);
+  content: counter(study);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+
+.studies a:hover {
+  background: rgba(208, 223, 190, 0.04);
+}
+
+/* Paper titles stay in the text face: they are the studies' own titles, too long for capitals. */
+.studyTitle {
+  color: var(--ink);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.studyRole {
+  color: var(--ink-soft);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.studyMeta {
+  color: var(--muted);
+  font-size: 0.875rem;
+  grid-column: 2;
+}
+
+.appendixBand {
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: clamp(24px, 5vw, 72px);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  margin: clamp(56px, 8vw, 104px) 0;
+  padding-bottom: clamp(48px, 6vw, 80px);
+}
+
+.appendixBand p {
+  color: var(--ink-soft);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  margin: 0 0 20px;
+  max-width: 40rem;
+}
+
+.textLink {
+  color: var(--acid);
+  font-size: 1rem;
+  text-underline-offset: 4px;
+}
+
+.footerLinks {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 1rem;
+  gap: 16px 32px;
+  margin-top: clamp(40px, 6vw, 72px);
+}
+
+.footerLinks a {
+  color: var(--ink);
+  text-underline-offset: 4px;
+}
+
+.companion {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #07110e;
+  color: #edf4ee;
+  display: grid;
+  gap: clamp(30px, 5vw, 64px);
+  grid-template-columns: minmax(0, 0.8fr) minmax(320px, 1.2fr);
+  margin-bottom: clamp(56px, 8vw, 104px);
+  padding: clamp(28px, 5vw, 64px);
+}
+
+.companionIntro > p {
+  color: var(--ink-soft);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  max-width: 34rem;
+}
+
+.askForm label,
+.formMeta,
+.liveStatus,
+.answerHeader {
+  font-size: 0.9375rem;
+}
+
+.suggestions {
+  display: grid;
+  gap: 8px;
+  margin-top: 34px;
+}
+
+.suggestions button {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid rgba(206, 226, 213, 0.2);
+  color: #cddbd1;
+  cursor: pointer;
+  font: inherit;
+  line-height: 1.45;
+  padding: 14px 0;
+  text-align: left;
+}
+
+.suggestions button:hover:not(:disabled),
+.suggestions button:focus-visible {
+  color: var(--acid);
+}
+
+.suggestions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.askForm {
+  align-self: start;
+  background: #101d29;
+  color: #dce5eb;
+  padding: clamp(24px, 4vw, 52px);
+}
+
+.askForm label {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.askForm textarea {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #526058;
+  border-top: 1px solid #526058;
+  color: inherit;
+  font: inherit;
+  font-size: clamp(1.08rem, 1.6vw, 1.36rem);
+  line-height: 1.55;
+  padding: 24px 0;
+  resize: vertical;
+  width: 100%;
+}
+
+.askForm textarea:focus-visible {
+  outline: 3px solid #8db93f;
+  outline-offset: 5px;
+}
+
+.askForm textarea:disabled {
+  opacity: 0.55;
+}
+
+.formMeta {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.formMeta button {
+  background: #101c15;
+  border: 1px solid #101c15;
+  color: #edf4ee;
+  cursor: pointer;
+  font: inherit;
+  padding: 14px 18px;
+}
+
+.formMeta button:hover:not(:disabled),
+.formMeta button:focus-visible {
+  background: #d3e7bc;
+  color: #07100e;
+}
+
+.formMeta button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.liveStatus {
+  align-items: center;
+  color: #afc2cc;
+  display: flex;
+  gap: 10px;
+  margin: 22px 0 0;
+}
+
+.liveStatus span {
+  background: #82b23b;
+  border-radius: 50%;
+  height: 8px;
+  width: 8px;
+}
+
+.errorNotice {
+  border-left: 3px solid #9f3d35;
+  color: #ffa89e;
+  line-height: 1.5;
+  padding-left: 14px;
+}
+
+.answer {
+  border-top: 1px solid rgba(206, 226, 213, 0.28);
+  grid-column: 1 / -1;
+  padding-top: 32px;
+}
+
+.answerHeader {
+  color: #d3e7bc;
+  display: flex;
+  justify-content: space-between;
+}
+
+.answerCopy {
+  font-size: clamp(1.08rem, 1.55vw, 1.34rem);
+  line-height: 1.75;
+  max-width: 930px;
+}
+
+.citations {
+  border-top: 1px solid rgba(206, 226, 213, 0.2);
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  list-style-position: inside;
+  margin: 40px 0 0;
+  padding: 26px 0 0;
+}
+
+.citations li {
+  color: var(--muted);
+}
+
+.citations a,
+.citations span {
+  color: #dce8df;
+}
+
+.citations small {
+  display: block;
+  line-height: 1.5;
+  margin: 8px 0 0 24px;
+}
+
+.kicker {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  margin: 0 0 12px;
+}
+
+.scientificNotice {
+  border-left: 2px solid var(--acid);
+  margin-bottom: clamp(56px, 8vw, 104px);
+  max-width: 52rem;
+  padding: 4px 0 4px 24px;
+}
+
+.scientificNotice strong {
+  color: var(--acid);
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.6vw, 2.4rem);
+  font-weight: 400;
+}
+
+.scientificNotice p {
+  color: var(--ink-soft);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  margin: 10px 0 0;
+}
+
+.validationSection {
+  margin-bottom: clamp(64px, 9vw, 120px);
+}
+
+.sectionLead p {
+  color: var(--ink-soft);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 44rem;
+}
+
+.tableScroll {
+  margin-top: 32px;
+  overflow-x: auto;
+}
+
+.tableScroll:focus-visible {
+  outline: 2px solid var(--acid);
+  outline-offset: 6px;
+}
+
+.tableScroll table {
+  border-collapse: collapse;
+  min-width: 760px;
+  width: 100%;
+}
+
+.tableScroll caption {
+  color: var(--ink-soft);
+  font-weight: 400;
+  line-height: 1.6;
+  max-width: 44rem;
+}
+
+.tableScroll th,
+.tableScroll td {
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9375rem;
+  padding: 16px 14px 16px 0;
+  text-align: left;
+}
+
+.tableScroll tbody td {
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.twoColumn {
+  display: grid;
+  gap: 1px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: clamp(56px, 8vw, 104px);
+}
+
+.paperPanel,
+.darkPanel {
+  padding: clamp(28px, 4vw, 56px);
+}
+
+.paperPanel {
+  background: #0f1d26;
+}
+
+.darkPanel {
+  background: #0a141c;
+}
+
+.paperPanel p,
+.darkPanel p {
+  color: var(--ink-soft);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.limitations {
+  border-top: 1px solid var(--line);
+  padding-top: 40px;
+}
+
+.limitations h2 {
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-weight: 350;
+  margin: 0 0 20px;
+}
+
+.limitations ul {
+  color: var(--ink-soft);
+  display: grid;
+  font-size: 1.0625rem;
+  gap: 12px;
+  line-height: 1.65;
+  max-width: 44rem;
+  padding-left: 22px;
+}
+
+@media (max-width: 900px) {
+  .studies a {
+    grid-template-columns: 32px minmax(0, 1fr);
+  }
+
+  .studyRole,
+  .studyMeta {
+    grid-column: 2;
+  }
+
+  .companion,
+  .twoColumn,
+  .appendixBand {
+    grid-template-columns: 1fr;
+  }
+
+  .askForm {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .citations {
+    grid-template-columns: 1fr;
+  }
+
+  .formMeta {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .formMeta button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .suggestions button,
+  .formMeta button {
+    transition: none;
+  }
+}

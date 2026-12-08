@@ -1,0 +1,281 @@
+:root {
+  --ink: #ece9df;
+  --ink-soft: #b9c4bd;
+  --muted: #94a39b;
+  --night: #080c10;
+  --night-soft: #0a1714;
+  --acid: #d0dfbe;
+  --line: rgba(207, 231, 215, 0.16);
+  --paper: #0d1721;
+  --paper-ink: #e3eaf0;
+  --font-body: 'Hanken Grotesk', system-ui, sans-serif;
+  --font-display: 'Janus Display Fallback', Arial, sans-serif;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Arial stretched to Nostromo's width at the 70% size-adjust set in layout.tsx (average advance
+   1.544 × Arial's, × 0.70), with matching ascent and descent, so titles barely move when the
+   display face arrives. */
+@font-face {
+  font-family: 'Janus Display Fallback';
+  src: local('Arial');
+  size-adjust: 108.09%;
+  ascent-override: 64.76%;
+  descent-override: 22.67%;
+  line-gap-override: 0%;
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  /* Resolved here, where next/font defines the family variables. */
+  --font-mono: var(--font-body);
+  margin: 0;
+  background: var(--night);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-synthesis: none;
+  font-weight: 400;
+  text-wrap: balance;
+}
+h1 em,
+h2 em,
+h3 em {
+  font-style: normal;
+}
+p {
+  text-wrap: pretty;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+a {
+  color: inherit;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+:focus-visible {
+  outline: 2px solid var(--acid);
+  outline-offset: 4px;
+}
+.srOnly {
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+.skipLink {
+  background: var(--acid);
+  color: #07100e;
+  font-size: 0.875rem;
+  font-weight: 700;
+  left: 18px;
+  padding: 12px 16px;
+  position: fixed;
+  top: -80px;
+  z-index: 100;
+}
+.skipLink:focus {
+  top: 14px;
+}
+.skipLinkSecondary {
+  left: 154px;
+}
+h1 {
+  font-size: clamp(3.6rem, 9vw, 8.4rem);
+  letter-spacing: -0.02em;
+  line-height: 0.82;
+  margin: 0;
+}
+table {
+  border-collapse: collapse;
+  min-width: 100%;
+}
+caption {
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding-bottom: 16px;
+  text-align: left;
+}
+th,
+td {
+  border-bottom: 1px solid var(--line);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+thead th {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+tbody th {
+  font-weight: 700;
+}
+tbody td {
+  color: #b8c4bc;
+}
+footer {
+  display: flex;
+  font-size: 0.875rem;
+  justify-content: space-between;
+  padding: 28px clamp(20px, 7vw, 112px);
+}
+footer p {
+  margin: 0;
+}
+html[data-motion='reduced'] {
+  scroll-behavior: auto;
+}
+
+html[data-motion='reduced'] *,
+html[data-motion='reduced'] *::before,
+html[data-motion='reduced'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-motion='full']) {
+    scroll-behavior: auto;
+  }
+
+  html:not([data-motion='full']) *,
+  html:not([data-motion='full']) *::before,
+  html:not([data-motion='full']) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --muted: #c6d2ca;
+    --line: rgba(236, 242, 237, 0.5);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --line: #52685d;
+  }
+
+  *,
+  *::before,
+  *::after {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+:root {
+  --observatory-glass: rgba(4, 13, 11, 0.82);
+  --observatory-glass-strong: rgba(3, 11, 9, 0.94);
+  --observatory-hairline: rgba(218, 235, 225, 0.14);
+  --observatory-highlight: rgba(238, 248, 241, 0.22);
+  --observatory-shadow: 0 32px 100px rgba(0, 0, 0, 0.52);
+  --observatory-shadow-soft: 0 18px 56px rgba(0, 0, 0, 0.3);
+  --observatory-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --observatory-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+html {
+  scroll-padding-block-start: 5rem;
+  scrollbar-gutter: stable;
+}
+
+body {
+  background:
+    radial-gradient(circle at 18% -8%, rgba(67, 104, 86, 0.08), transparent 31rem), var(--night);
+}
+
+::selection {
+  background: rgba(184, 241, 92, 0.86);
+  color: #06100c;
+}
+
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar {
+    height: 10px;
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #030806;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(189, 211, 198, 0.24);
+    border: 3px solid #030806;
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(189, 211, 198, 0.42);
+  }
+}
+
+@media (max-width: 640px) {
+  html {
+    scroll-padding-block-start: 3.5rem;
+  }
+}
+
+/* Route changes crossfade with a short rise; the header stays put. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+}
+::view-transition-old(page) {
+  animation: 160ms ease-in both page-out;
+}
+::view-transition-new(page) {
+  animation: 420ms var(--ease-out) 60ms both page-in;
+}
+@keyframes page-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(page),
+  ::view-transition-new(page) {
+    animation-duration: 1ms;
+    animation-delay: 0ms;
+  }
+}

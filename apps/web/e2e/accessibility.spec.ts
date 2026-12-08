@@ -1,0 +1,75 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test, type Page } from '@playwright/test';
+
+const axeTags = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
+
+async function analyzeStablePage(page: Page) {
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      return await new AxeBuilder({ page }).withTags(axeTags).analyze();
+    } catch (error) {
+      const wasNavigationRace =
+        error instanceof Error &&
+        (error.message.includes('Execution context was destroyed') ||
+          error.message.includes('window.axe.utils'));
+
+      if (!wasNavigationRace || attempt === 2) {
+        throw error;
+      }
+
+      await page.waitForLoadState('domcontentloaded');
+    }
+  }
+
+  throw new Error('Accessibility scan did not complete');
+}
+
+const routes = [
+  '/observatory?scenario=S9&instrument=deep_space_probes',
+  '/atlas?compare=S1,S4,S9',
+  '/atlas/s9',
+  '/methods',
+  '/sources',
+  '/accessibility',
+  '/research',
+  '/research/resilience',
+  '/privacy',
+  '/this-route-does-not-exist',
+] as const;
+
+for (const route of routes) {
+  test(`${route} has no automatically detectable WCAG A/AA violations`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto(route);
+
+    const results = await analyzeStablePage(page);
+
+    expect(results.violations).toEqual([]);
+  });
+}
+
+test('/ guided mode has no automatically detectable WCAG A/AA violations', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  await expect(page.locator('[data-voyage]')).toBeVisible();
+
+  const results = await analyzeStablePage(page);
+
+  expect(results.violations).toEqual([]);
+});
+
+test('/ WebGL fallback is axe-scanned as the complete article', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.addInitScript(() => {
+    HTMLCanvasElement.prototype.getContext = () => null;
+  });
+  await page.goto('/');
+
+  await expect(page.locator('[data-mode="reading"]')).toBeVisible();
+  await expect(page.locator('[data-stage-status]')).toBeHidden();
+  await expect(page.locator('[data-chapter]')).toHaveCount(17);
+
+  const results = await analyzeStablePage(page);
+
+  expect(results.violations).toEqual([]);
+});

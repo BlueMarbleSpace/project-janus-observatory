@@ -1,0 +1,290 @@
+.controls {
+  align-items: end;
+  border-bottom: 1px solid rgba(186, 212, 227, 0.2);
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(260px, 1fr) auto;
+  padding-bottom: 24px;
+}
+
+.searchLabel {
+  color: #afc2cc;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8125rem;
+  gap: 10px;
+  letter-spacing: 0.01em;
+}
+
+.searchLabel input {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgba(186, 212, 227, 0.35);
+  border-radius: 0;
+  color: #dce5eb;
+  font-family: var(--font-body);
+  font-size: clamp(1.4rem, 3vw, 2.6rem);
+  letter-spacing: -0.02em;
+  padding: 5px 0 11px;
+  width: 100%;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.filters button {
+  background: transparent;
+  border: 1px solid rgba(186, 212, 227, 0.2);
+  color: #afc2cc;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8125rem;
+  padding: 11px 13px;
+}
+
+.filters button[aria-pressed='true'] {
+  background: #102019;
+  color: var(--acid);
+}
+
+.resultCount {
+  color: #afc2cc;
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8125rem;
+  margin: 17px 0 0;
+}
+
+.ledger {
+  border-bottom: 1px solid rgba(186, 212, 227, 0.18);
+  list-style: none;
+  margin: 34px 0 0;
+  padding: 0;
+}
+
+.entry {
+  border-top: 1px solid rgba(186, 212, 227, 0.18);
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 58px minmax(310px, 1fr) minmax(160px, 0.42fr) minmax(210px, 0.58fr) auto;
+  min-height: 112px;
+  padding: 20px 0;
+  scroll-margin-top: 96px;
+}
+
+.index,
+.kind,
+.entryMeta dt,
+.entryMeta dd,
+.entry > a,
+.locator {
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+
+.index {
+  color: #afc2cc;
+  font-size: 0.8125rem;
+}
+
+.entryIdentity {
+  min-width: 0;
+}
+
+.kind {
+  color: #afc2cc;
+  display: block;
+  font-size: 0.8125rem;
+  margin-bottom: 10px;
+}
+
+/* Source titles are citations: they stay whole, in the text face, rather than in long capitals. */
+.entryIdentity h3 {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.8vw, 1.5rem);
+  font-weight: 520;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.entryIdentity p {
+  color: #afc2cc;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  margin: 9px 0 0;
+}
+
+.entryMeta {
+  margin: 0;
+}
+
+.entryMeta div {
+  border-top: 1px solid rgba(186, 212, 227, 0.12);
+  padding: 7px 0;
+}
+
+.entryMeta div:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.entryMeta dt {
+  color: #afc2cc;
+  font-size: 0.8125rem;
+}
+
+.entryMeta dd {
+  color: #afc2cc;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  margin: 5px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.entryMeta dd a {
+  background: transparent;
+  color: inherit;
+  display: inline;
+  font: inherit;
+  letter-spacing: inherit;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-transform: none;
+}
+
+.locator {
+  color: #afc2cc;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  margin: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.provenance {
+  min-width: 0;
+}
+
+.provenance details {
+  border-top: 1px solid rgba(186, 212, 227, 0.12);
+  color: #afc2cc;
+  margin-top: 12px;
+  padding-top: 9px;
+}
+
+.provenance summary {
+  color: #afc2cc;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8125rem;
+  letter-spacing: 0.01em;
+}
+
+.provenance details dl {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 12px 0 0;
+}
+
+.provenance details dl div {
+  min-width: 0;
+}
+
+.provenance details dt {
+  color: #afc2cc;
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8125rem;
+  letter-spacing: 0.01em;
+}
+
+.provenance details dd,
+.provenance details li,
+.provenance details p {
+  color: #afc2cc;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.provenance details dd {
+  margin: 4px 0 0;
+}
+
+.provenance details ol {
+  margin: 12px 0 0;
+  padding-left: 18px;
+}
+
+.provenance details p {
+  margin: 12px 0 0;
+}
+
+.entry > a {
+  background: #0d1721;
+  color: #afc2cc;
+  font-size: 0.8125rem;
+  height: fit-content;
+  white-space: nowrap;
+}
+
+.empty {
+  border-bottom: 1px solid rgba(186, 212, 227, 0.18);
+  color: #afc2cc;
+  line-height: 1.7;
+  padding: 46px 0;
+}
+
+@media (max-width: 1050px) {
+  .entry {
+    grid-template-columns: 44px minmax(280px, 1fr) minmax(180px, 0.55fr) auto;
+  }
+
+  .entryMeta {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .controls {
+    align-items: start;
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    justify-content: flex-start;
+  }
+
+  .entry {
+    gap: 10px 14px;
+    grid-template-columns: 30px 1fr;
+  }
+
+  .entry > :not(.index, .entryIdentity) {
+    grid-column: 2;
+  }
+
+  .entry > a {
+    white-space: normal;
+  }
+
+  .entryMeta {
+    display: block;
+  }
+
+  .provenance details dl {
+    grid-template-columns: 1fr;
+  }
+}

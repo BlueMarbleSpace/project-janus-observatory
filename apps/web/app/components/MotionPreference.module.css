@@ -1,0 +1,77 @@
+.motionPreference {
+  align-items: center;
+  backdrop-filter: none;
+  background: #080c10;
+  border: 0;
+  bottom: max(7px, env(safe-area-inset-bottom));
+  color: var(--ink);
+  display: flex;
+  gap: 10px;
+  padding: 6px;
+  position: fixed;
+  right: max(14px, env(safe-area-inset-right));
+  z-index: 90;
+}
+
+.label {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.75rem;
+  letter-spacing: 0.01em;
+  padding-left: 6px;
+}
+
+.options {
+  display: flex;
+}
+
+.option {
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.75rem;
+  letter-spacing: 0.01em;
+  min-height: 32px;
+  padding: 7px 9px;
+}
+
+.option[aria-pressed='true'] {
+  background: #cbdcba24;
+  color: #d2e3bd;
+}
+
+.option:hover:not([aria-pressed='true']) {
+  color: var(--ink);
+}
+
+@media (max-width: 760px) {
+  .motionPreference {
+    left: max(10px, env(safe-area-inset-left));
+    right: max(10px, env(safe-area-inset-right));
+  }
+
+  .options {
+    flex: 1;
+  }
+
+  .option {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .motionPreference {
+    backdrop-filter: none;
+    background: var(--night);
+  }
+}
+
+@media print {
+  .motionPreference {
+    display: none;
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "sha256:a93da15bce68f5d475179bccf968199c0f247a58242e1477244939848ceb754f",
+  "generatedAt": "2026-08-12T22:05:39+00:00",
+  "releaseStatus": "candidate_pending_independent_review",
+  "reviewAttestationHash": null,
+  "files": [
+    {
+      "path": "collapse/independent-validation.json",
+      "sha256": "3a36ce462795479e37a414e8347be15f8fc7da2243aed1ba03d570ff5e633061",
+      "bytes": 16489
+    },
+    {
+      "path": "downloads/janus-observability-1.0.0.csv",
+      "sha256": "d57931f9e84181cf18337577a8411bb8745c297d71f6ab739e2191ca34851a30",
+      "bytes": 6664
+    },
+    {
+      "path": "downloads/janus-observatory-1.0.0.json",
+      "sha256": "d7d78f7739aa5bee2d163812015b707a6d67313a5e96959600159f158eb6f5b7",
+      "bytes": 705567
+    },
+    {
+      "path": "downloads/janus-scenarios-1.0.0.csv",
+      "sha256": "74e750d04c9bdca6237983f6b2332d3d699d9545991ac9183bda42b4f3735ed4",
+      "bytes": 57240
+    },
+    {
+      "path": "research/corpus.json",
+      "sha256": "22c4166ce56a46b500eb7b23294f07d4863f6269d2805e5ed74da3dd144b46e2",
+      "bytes": 529327
+    },
+    {
+      "path": "research/index.json",
+      "sha256": "e511175f1e436eb347846cbb2ab70ad6febc841ab2c50209a8e14396ee9fbbbb",
+      "bytes": 639
+    },
+    {
+      "path": "review/canonical-review.json",
+      "sha256": "e48051b81d3e9ef147fac6699ed4cd792536abc22a165691494abbf7166f318a",
+      "bytes": 928293
+    },
+    {
+      "path": "review/discrepancies.json",
+      "sha256": "d045be7a6db328f155066687f7788070fb22995982f0f9bd87531756640b2c33",
+      "bytes": 1481
+    },
+    {
+      "path": "review/pages/collapse.html",
+      "sha256": "bc8a1d9429155756c524e5c50158f38145016eb61f88561183c673e2a90f26cd",
+      "bytes": 136356
+    },
+    {
+      "path": "review/pages/earthAtmosphere.html",
+      "sha256": "bd615758dea6e0170b4a1feeb758cb4806279831dcc1b7079ccf4ed52bf95b59",
+      "bytes": 148645
+    },
+    {
+      "path": "review/pages/growth.html",
+      "sha256": "4434690fdcc071bb7d75eb6b41af5e3f37f285c744c6c2f9b8c6122656eff6ff",
+      "bytes": 47272
+    },
+    {
+      "path": "review/pages/index.html",
+      "sha256": "2ecde2d48fe608b516a4b5302ef439ec389e044bbd6fb630b3c5f55beb295bbd",
+      "bytes": 3086
+    },
+    {
+      "path": "review/pages/morphology.html",
+      "sha256": "918cc487778e9c9a5544b210aa7c419307ff593e30cb7362834a8a5d54705a2d",
+      "bytes": 153597
+    },
+    {
+      "path": "review/pages/observability.html",
+      "sha256": "12dbf83d6020b9cd9be54d65e18e4a5809088cfc22cd1daee20d3d1a318601fe",
+      "bytes": 101242
+    },
+    {
+      "path": "review/pages/planetary.html",
+      "sha256": "225e2e6b5390e30733e23637d763ce2575ea0471ee39827b54cb73ee434b6b30",
+      "bytes": 222182
+    },
+    {
+      "path": "review/pages/system.html",
+      "sha256": "fd004949c18973e053ed85b7264dad2fe5593e0367af486ba460ca4d759919c2",
+      "bytes": 105070
+    },
+    {
+      "path": "review/pages/venusAtmosphere.html",
+      "sha256": "428299218729aa7a8e1a3c3bcf6ab0e3ff1417420389a4153deb9d7d9a852942",
+      "bytes": 79898
+    },
+    {
+      "path": "review/reconciliations/paper-01-table-7--paper-03-table-1.json",
+      "sha256": "f293946029ba2cb9f29a8d1217cdfbb86cdeb89c1f98280e79c9756fd109736b",
+      "bytes": 8506
+    },
+    {
+      "path": "runtime/collapse.json",
+      "sha256": "b24feb50e1015ca65ddca909523c761b4af5b5886b23c02d49283a838f0fdcda",
+      "bytes": 85818
+    },
+    {
+      "path": "runtime/earth-atmosphere.json",
+      "sha256": "dcfa897ee6816db2a13c616dc43bc9751c43def9dd58e0ddcb7f42e45d97ec2f",
+      "bytes": 99194
+    },
+    {
+      "path": "runtime/growth.json",
+      "sha256": "088fbcde2eb31e189aafea0b2d5209af17842d45d33b1e35aabfb18be46ad8b7",
+      "bytes": 24339
+    },
+    {
+      "path": "runtime/morphology.json",
+      "sha256": "c913f1aeb6b2dba8152f659353343b1554259f6ed414878e0b631b986a00e6b0",
+      "bytes": 87983
+    },
+    {
+      "path": "runtime/observability.json",
+      "sha256": "f91eecb4acc5e96b30e07939494233af3b6c0772c9fcc6e7fb5b743fb686e358",
+      "bytes": 46076
+    },
+    {
+      "path": "runtime/planetary.json",
+      "sha256": "f53b1a2d74bf7f177a088c41121bff522c6ca6ddc7d0f2497fb625d2f40151a8",
+      "bytes": 154073
+    },
+    {
+      "path": "runtime/release-identity.json",
+      "sha256": "0ea0f0bbd5d11f74568bdc597a4b25aced3b7cdc7394cf0f0ee3d86f590fa8af",
+      "bytes": 254
+    },
+    {
+      "path": "runtime/system.json",
+      "sha256": "8abc1b7317afaba7b704c68959b1fc7aeb2382835af62aaf2e09e729eff9e22a",
+      "bytes": 68911
+    },
+    {
+      "path": "runtime/venus-atmosphere.json",
+      "sha256": "8306fc97713f863478ef3ffc201340a8fadb3cc5af124c21b7344620dc0c3e3c",
+      "bytes": 51695
+    }
+  ]
+}

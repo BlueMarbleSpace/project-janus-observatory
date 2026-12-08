@@ -1,0 +1,49 @@
+.quantity {
+  display: grid;
+  gap: 7px;
+  text-align: left;
+}
+.quantity strong {
+  color: var(--ink);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.quantity small {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+.comparison {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  color: #c2d6e5;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+.comparison svg {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  color: var(--acid);
+}
+.reference {
+  border-block: 1px solid var(--line);
+  padding: 18px 0;
+  margin: 24px 0;
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.reference summary {
+  cursor: pointer;
+  color: var(--ink);
+  padding: 8px 0;
+}
+.reference p {
+  max-width: 68ch;
+}
+.reference a {
+  display: inline-block;
+  margin: 0 20px 10px 0;
+  color: var(--acid);
+}
